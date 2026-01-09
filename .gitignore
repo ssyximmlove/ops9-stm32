@@ -1,0 +1,7 @@
+/MDK-ARM/*
+
+/.idea
+
+/build
+
+/cmake-build-debug-stm32
